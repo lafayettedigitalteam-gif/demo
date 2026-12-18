@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Website info | Lafayette Digital</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,sans-serif;background:#faf8f4;color:#1c1a17;line-height:1.5}
+.wrap{max-width:640px;margin:0 auto;padding:28px 18px 60px}
+h1{font-family:Georgia,serif;font-size:30px;margin:6px 0 4px}.sub{color:#6b6459;margin:0 0 22px}
+.tag{display:inline-block;background:#1c2b3a;color:#fff;border-radius:999px;padding:4px 12px;font-size:13px;font-weight:600}
+label{display:block;font-weight:600;margin:18px 0 6px}small{display:block;color:#7a7266;font-weight:400;margin-top:2px}
+input,textarea{width:100%;padding:12px;border:1px solid #dcd5c9;border-radius:10px;font:16px system-ui;background:#fff}
+textarea{min-height:110px}input:focus,textarea:focus{outline:none;border-color:#d4472b;box-shadow:0 0 0 3px rgba(212,71,43,.15)}
+button{margin-top:26px;width:100%;padding:16px;border:0;border-radius:999px;background:#d4472b;color:#fff;font:600 17px system-ui;cursor:pointer}
+.card{background:#fff;border:1px solid #e7e3dc;border-radius:16px;padding:22px}
+.thanks{display:none;text-align:center;padding:40px 10px}.thanks h1{font-size:34px}
+.foot{text-align:center;color:#8a8275;font-size:13px;margin-top:24px}
+</style></head><body><div class="wrap">
+<div id="form"><span class="tag">Lafayette Digital</span>
+<h1>Let's finish your website 🎉</h1>
+<p class="sub">Fill in what you can for <b id="biz">your business</b> - anything you skip, I'll ask you about. Takes about 3 minutes.</p>
+<form class="card" method="POST" action="https://formsubmit.co/lafayettedigital.team@gmail.com">
+<input type="hidden" name="_subject" id="subj" value="AI City intake">
+<input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false">
+<input type="hidden" name="_next" id="next" value="">
+<input type="hidden" name="client_id" id="cid" value="">
+<label>Business name<input name="business_name" id="bn" required></label>
+<label>Your name<input name="contact_name" placeholder="so I know who I'm talking to"></label>
+<label>Best phone number<input name="phone" type="tel"></label>
+<label>Business email<small>shown on your website (optional)</small><input name="email" type="email"></label>
+<label>Hours<small>one per line, e.g. Mon-Fri 9am-6pm</small><textarea name="hours" placeholder="Mon-Fri 9am-6pm&#10;Sat 9am-3pm&#10;Sun closed"></textarea></label>
+<label>Services + prices<small>one per line, e.g. Men's cut - $25</small><textarea name="prices" placeholder="Men's cut - $25&#10;Beard trim - $10"></textarea></label>
+<label>Online booking link<small>Square, Vagaro, Booksy, etc. - leave blank if people call to book</small><input name="booking" type="url" placeholder="https://"></label>
+<label>Instagram link<input name="instagram" placeholder="https://instagram.com/yourbusiness"></label>
+<label>Facebook link<input name="facebook"></label>
+<label>TikTok link<input name="tiktok"></label>
+<label>Logo or photos<small>paste a link (Google Drive, Dropbox, Instagram post) - or just text them to me</small><input name="logo"></label>
+<label>About your business<small>a few sentences in your own words - how long you've been open, what makes you special</small><textarea name="about"></textarea></label>
+<label>Domain you want<small>e.g. yourbusiness.com - or leave blank and I'll suggest one</small><input name="domain"></label>
+<label>Anything else?<textarea name="notes" style="min-height:70px"></textarea></label>
+<button type="submit">Send my info</button>
+</form>
+<p class="foot">Questions? Call or text 7652302278â€¬â€¬</p></div>
+<div class="thanks" id="thanks"><h1>Thank you! 🙌</h1><p class="sub">I got your info and I'll start on your website right away. I'll text you when it's ready to look at.</p><p class="foot">Lafayette Digital · 7652302278â€¬â€¬</p></div>
+</div>
+<script>
+const q=new URLSearchParams(location.search);
+if(q.get('thanks')){document.getElementById('form').style.display='none';document.getElementById('thanks').style.display='block';}
+const id=q.get('c')||'',name=q.get('n')||'';
+document.getElementById('cid').value=id;document.getElementById('subj').value='AI City intake #'+id+(name?' - '+name:'');
+if(name){document.getElementById('biz').textContent=name;document.getElementById('bn').value=name;}
+document.getElementById('next').value=location.origin+location.pathname+'?thanks=1';
+</script></body></html>
